@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Multilevel Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Multilevel Guessing Game</h1>
+        <p class="lead">Guess the number. Hints will tell you higher or lower.</p>
+      </header>
+
+      <section class="setup">
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty">
+          <option value="easy">Easy (1-10)</option>
+          <option value="medium">Medium (1-50)</option>
+          <option value="hard">Hard (1-100)</option>
+        </select>
+        <button id="startBtn" class="btn">Start Game</button>
+      </section>
+
+      <section id="game" class="game hidden">
+        <div class="status">
+          <div>Range: <span id="range">-</span></div>
+          <div>Attempts left: <span id="attempts">-</span></div>
+          <div>Score: <span id="score">0</span></div>
+          <div>High score: <span id="high">0</span></div>
+        </div>
+
+        <div class="play">
+          <label for="guess">Enter your guess:</label>
+          <input id="guess" type="number" inputmode="numeric" />
+          <button id="submitBtn" class="btn">Submit</button>
+        </div>
+
+        <div id="hint" class="hint" aria-live="polite"></div>
+
+        <div class="controls">
+          <button id="replayBtn" class="btn secondary hidden">Play Again</button>
+        </div>
+      </section>
+
+      <footer>
+        <small>Built with ❤️ — Multilevel Guessing Game</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
